@@ -3,8 +3,8 @@ package phase3
 import (
 	"sort"
 
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
 )
 
 type initDirection uint8

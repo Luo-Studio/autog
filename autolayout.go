@@ -3,12 +3,12 @@ package autog
 import (
 	"slices"
 
-	"github.com/nulab/autog/graph"
-	ig "github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
-	"github.com/nulab/autog/internal/processor"
-	"github.com/nulab/autog/internal/processor/postprocessor"
-	"github.com/nulab/autog/internal/processor/preprocessor"
+	"github.com/Luo-Studio/autog/graph"
+	ig "github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/processor"
+	"github.com/Luo-Studio/autog/internal/processor/postprocessor"
+	"github.com/Luo-Studio/autog/internal/processor/preprocessor"
 )
 
 // Layout executes the layout algorithm on the graph G obtained from source. It panics if G contains no nodes.

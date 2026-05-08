@@ -3,9 +3,9 @@ package phase5
 import (
 	"slices"
 
-	"github.com/nulab/autog/internal/geom"
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/geom"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
 )
 
 func execSplines(g *graph.DGraph, routes []routableEdge) {

@@ -1,7 +1,7 @@
 package processor
 
 import (
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 // P represents a pipeline processor

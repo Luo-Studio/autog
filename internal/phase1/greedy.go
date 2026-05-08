@@ -6,7 +6,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 type greedyProcessor struct {

@@ -1,6 +1,6 @@
 package phase1
 
-import "github.com/nulab/autog/internal/graph"
+import "github.com/Luo-Studio/autog/internal/graph"
 
 type depthFirstProcessor struct {
 	visited    graph.NodeSet

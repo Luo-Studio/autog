@@ -1,8 +1,8 @@
 package phase5
 
 import (
-	"github.com/nulab/autog/internal/graph"
-	"github.com/nulab/autog/internal/num"
+	"github.com/Luo-Studio/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/num"
 )
 
 func flatStraight(from, to *graph.Node) [][2]float64 {

@@ -3,7 +3,7 @@ package phase4
 import (
 	"slices"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 func execPackRight(g *graph.DGraph, params graph.Params) {

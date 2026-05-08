@@ -3,7 +3,7 @@ package phase4
 import (
 	"slices"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 // This implements an heuristic for x-coordinate assignment similar to the one proposed by Brandes & Köpf.

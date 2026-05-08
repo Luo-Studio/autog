@@ -4,8 +4,8 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/nulab/autog/internal/graph"
-	"github.com/nulab/autog/internal/ns"
+	"github.com/Luo-Studio/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/ns"
 )
 
 type networkSimplexProcessor struct {

@@ -1,13 +1,13 @@
 package autog
 
 import (
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
-	cbreaking "github.com/nulab/autog/internal/phase1"
-	layering "github.com/nulab/autog/internal/phase2"
-	ordering "github.com/nulab/autog/internal/phase3"
-	positioning "github.com/nulab/autog/internal/phase4"
-	routing "github.com/nulab/autog/internal/phase5"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
+	cbreaking "github.com/Luo-Studio/autog/internal/phase1"
+	layering "github.com/Luo-Studio/autog/internal/phase2"
+	ordering "github.com/Luo-Studio/autog/internal/phase3"
+	positioning "github.com/Luo-Studio/autog/internal/phase4"
+	routing "github.com/Luo-Studio/autog/internal/phase5"
 )
 
 type options struct {

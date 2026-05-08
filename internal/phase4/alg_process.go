@@ -1,8 +1,8 @@
 package phase4
 
 import (
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
 )
 
 // Process runs this positioning algorithm on the input graph. The graph nodes must be layered and ordered.

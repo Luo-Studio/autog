@@ -1,6 +1,6 @@
 package phase5
 
-import "github.com/nulab/autog/internal/graph"
+import "github.com/Luo-Studio/autog/internal/graph"
 
 type routableEdge struct {
 	*graph.Edge

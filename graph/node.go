@@ -1,6 +1,6 @@
 package graph
 
-import "github.com/nulab/autog/internal/graph"
+import "github.com/Luo-Studio/autog/internal/graph"
 
 type Size = graph.Size
 

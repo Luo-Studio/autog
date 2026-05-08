@@ -1,4 +1,4 @@
-module github.com/nulab/autog
+module github.com/Luo-Studio/autog
 
 go 1.25
 

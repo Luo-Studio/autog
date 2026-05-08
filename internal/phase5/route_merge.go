@@ -3,7 +3,7 @@ package phase5
 import (
 	"slices"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 // merge long edges and at the same time collect route information;

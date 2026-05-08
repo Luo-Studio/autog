@@ -1,6 +1,6 @@
 package graph
 
-import ig "github.com/nulab/autog/internal/graph"
+import ig "github.com/Luo-Studio/autog/internal/graph"
 
 type (
 	Source    = ig.Source

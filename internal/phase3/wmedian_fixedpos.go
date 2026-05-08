@@ -1,7 +1,7 @@
 package phase3
 
 import (
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 type fixedPositions struct {
