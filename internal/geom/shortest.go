@@ -36,6 +36,14 @@ func Shortest(p1, p2 P, rects []Rect) []P {
 	// find list of diagonals that the path has to cross
 	dlist := crossedDiagonals(start.ID, end.ID, adj, map[int]bool{})
 
+	// crossedDiagonals returns nil when start and end triangles are
+	// disconnected in the dual graph (e.g. the merged-rectangle
+	// polygon has multiple components because consecutive rects
+	// don't overlap horizontally). Fall back to a direct path.
+	if len(dlist) == 0 {
+		return []P{p2, p1}
+	}
+
 	// append the last diagonal that has p2 as endpoint, it doesn't matter by which endpoint it's connected
 	dlist = append(dlist, &Segment{dlist[len(dlist)-1].A, p2})
 
