@@ -4,7 +4,7 @@ import (
 	"math"
 	"slices"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 type Processor struct {

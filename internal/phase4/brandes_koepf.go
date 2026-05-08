@@ -6,8 +6,8 @@ import (
 	"slices"
 	"sort"
 
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
 )
 
 // todo: make sure this accounts for node sizes and ports.

@@ -3,12 +3,12 @@ package autog
 import (
 	"testing"
 
-	"github.com/nulab/autog/internal/graph"
-	"github.com/nulab/autog/internal/phase1"
-	"github.com/nulab/autog/internal/phase2"
-	"github.com/nulab/autog/internal/phase3"
-	"github.com/nulab/autog/internal/phase4"
-	"github.com/nulab/autog/internal/phase5"
+	"github.com/Luo-Studio/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/phase1"
+	"github.com/Luo-Studio/autog/internal/phase2"
+	"github.com/Luo-Studio/autog/internal/phase3"
+	"github.com/Luo-Studio/autog/internal/phase4"
+	"github.com/Luo-Studio/autog/internal/phase5"
 	"github.com/stretchr/testify/assert"
 )
 

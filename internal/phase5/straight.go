@@ -1,6 +1,6 @@
 package phase5
 
-import "github.com/nulab/autog/internal/graph"
+import "github.com/Luo-Studio/autog/internal/graph"
 
 func execStraightRouting(routes []routableEdge) {
 	for _, r := range routes {

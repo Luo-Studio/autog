@@ -1,6 +1,6 @@
 package phase4
 
-import "github.com/nulab/autog/internal/graph"
+import "github.com/Luo-Studio/autog/internal/graph"
 
 func execVerticalAlign(g *graph.DGraph, params graph.Params) {
 	maxW := 0.0

@@ -3,7 +3,7 @@ package phase3
 import (
 	"strconv"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 )
 
 func breakLongEdges(g *graph.DGraph) {

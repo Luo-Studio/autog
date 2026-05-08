@@ -1,8 +1,8 @@
 package phase2
 
 import (
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
 )
 
 // Process runs this layering algorithm on the input graph. The graph must be acyclic.

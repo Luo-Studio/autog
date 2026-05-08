@@ -1,8 +1,8 @@
 package phase5
 
 import (
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
 )
 
 func (alg Alg) Process(g *graph.DGraph, params graph.Params) {

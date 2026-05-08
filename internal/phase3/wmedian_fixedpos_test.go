@@ -3,7 +3,7 @@ package phase3
 import (
 	"testing"
 
-	"github.com/nulab/autog/internal/graph"
+	"github.com/Luo-Studio/autog/internal/graph"
 	"github.com/stretchr/testify/assert"
 )
 

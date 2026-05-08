@@ -1,9 +1,9 @@
 package preprocessor
 
 import (
-	"github.com/nulab/autog/internal/graph"
-	imonitor "github.com/nulab/autog/internal/monitor"
-	"github.com/nulab/autog/internal/processor"
+	"github.com/Luo-Studio/autog/internal/graph"
+	imonitor "github.com/Luo-Studio/autog/internal/monitor"
+	"github.com/Luo-Studio/autog/internal/processor"
 )
 
 func IgnoreSelfLoops(g *graph.DGraph) processor.F {

@@ -1,6 +1,6 @@
 package postprocessor
 
-import "github.com/nulab/autog/internal/graph"
+import "github.com/Luo-Studio/autog/internal/graph"
 
 // UnreverseEdges restores edge direction that was reversed during the cycle-breaking phase
 func UnreverseEdges(g *graph.DGraph) {

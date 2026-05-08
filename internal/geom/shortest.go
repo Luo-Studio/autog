@@ -3,7 +3,7 @@ package geom
 import (
 	"slices"
 
-	"github.com/nulab/autog/internal/collectors"
+	"github.com/Luo-Studio/autog/internal/collectors"
 )
 
 // Shortest finds the shortest path between p1 and p2 through the inner polygon identified by the given list of rectangles.

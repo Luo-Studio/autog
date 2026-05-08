@@ -1,6 +1,6 @@
 package monitor
 
-import "github.com/nulab/autog/internal/processor"
+import "github.com/Luo-Studio/autog/internal/processor"
 
 type Monitor interface {
 	Log(phase int, alg, key string, val any)
