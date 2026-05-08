@@ -373,7 +373,14 @@ func (p *brandesKoepfPositioner) placeBlock(v *graph.Node, c *classes, layout la
 
 	for layout.alignment[w] != v {
 		w = layout.alignment[w]
-		c.xcoord[w] = c.xcoord[v]
+		// Align block members by their centres rather than their
+		// left edges. When the block root v and member w have
+		// different widths, anchoring left edges leaves their
+		// centres offset — the visible result is slanted edges
+		// between vertically-stacked nodes of different widths.
+		// Computing w.X = v.X + (v.W - w.W) / 2 puts both centres
+		// on the same vertical line.
+		c.xcoord[w] = c.xcoord[v] + (v.W-w.W)/2
 		c.sinks[w] = c.sinks[v]
 	}
 }
